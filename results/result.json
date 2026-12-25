@@ -1,0 +1,17 @@
+{
+ "name": "vlm_p4_llava_cot",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.355,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.467,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-25 15:50",
+ "notes": "LLaVA-CoT 11B (Xu et al. 2024); weights Xkev/Llama-3.2V-11B-cot; shape 0.470, relation 0.240; parsable replies 200/200; seed 777"
+}
